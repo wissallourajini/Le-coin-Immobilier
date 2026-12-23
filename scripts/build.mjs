@@ -5,7 +5,7 @@ import { dirname, join } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
-const site = join(root, "site");
+const site = root; // the repository root is the website
 const data = await import(pathToFileURL(join(site, "assets/js/data.js")).href);
 const { AGENCY, PROPERTIES, fmtSurface, fmtPrice, typeLabel, usageLabel } = data;
 const { folioHTML, cardHTML } = await import(pathToFileURL(join(site, "assets/js/cards.js")).href);

@@ -1,17 +1,17 @@
 <!DOCTYPE html>
-<html lang="fr" data-page="404">
+<html lang="fr" data-page="biens">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Page introuvable — Le Coin Immobilier Kélibia</title>
-<meta name="description" content="Cette page n’existe pas ou plus.">
+<title>Biens à vendre à Kélibia et Kerkouane — Le Coin Immobilier</title>
+<meta name="description" content="Tous les biens publiés par Le Coin Immobilier Kélibia : appartements et villas à vendre à Kerkouane et au centre de Kélibia, Cap Bon.">
 <meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#040227">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Page introuvable — Le Coin Immobilier Kélibia">
-<meta property="og:description" content="Cette page n’existe pas ou plus.">
+<meta property="og:title" content="Biens à vendre à Kélibia et Kerkouane — Le Coin Immobilier">
+<meta property="og:description" content="Tous les biens publiés par Le Coin Immobilier Kélibia : appartements et villas à vendre à Kerkouane et au centre de Kélibia, Cap Bon.">
 <meta property="og:locale" content="fr_TN">
-<link rel="canonical" href="/">
+<link rel="canonical" href="/biens/">
 <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
 <script>
 (function(){var d=document.documentElement;d.setAttribute('data-js','');
@@ -23,7 +23,7 @@ setTimeout(function(){d.setAttribute('data-failsafe','')},6000);})();
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@300;400;500;600&family=Aref+Ruqaa:wght@400;700&family=Marcellus&family=Montserrat:wght@500;600&display=swap">
-<link rel="stylesheet" href="/assets/css/site.css?v=my076lrd">
+<link rel="stylesheet" href="/assets/css/site.css?v=my07e6pd">
 <script type="importmap">{"imports":{"three":"/assets/vendor/three/three.module.min.js","three/addons/":"/assets/vendor/three/addons/"}}</script>
 
 
@@ -42,7 +42,7 @@ setTimeout(function(){d.setAttribute('data-failsafe','')},6000);})();
     <span class="wordmark"><span>LE COIN</span><span>IMMOBILIER</span></span>
   </a>
   <nav class="hdr__nav" aria-label="Navigation principale" data-navbar>
-    <a href="/biens/" data-nav="biens">Nos biens</a>
+    <a href="/biens/" data-nav="biens" aria-current="page">Nos biens</a>
     <a href="/#cap" data-nav="kelibia">Kélibia</a>
     <a href="/#marches" data-nav="marches">Facilités 5 ans</a>
     <a href="/confier/" data-nav="confier">Confier un bien</a>
@@ -72,15 +72,65 @@ setTimeout(function(){d.setAttribute('data-failsafe','')},6000);})();
   </div>
 </div>
 <main id="contenu" tabindex="-1">
-<section class="sec notfound" aria-labelledby="nf-title">
-  <div class="notfound__mark"><svg class="mark mark--xl" viewBox="0 0 100 100" aria-hidden="true" focusable="false">
-  <path class="mark__gold" d="M0 0H100V21H91V8.6H9V91.4H21.6V100H0Z"/>
-  <path class="mark__frame" fill-rule="evenodd" d="M24.8 25.3H100V100H24.8ZM31.7 32.2V93.1H93.1V32.2Z"/>
-  <g class="mark__win"><rect x="64.4" y="44.7" width="7.3" height="7.3"/><rect x="74.3" y="44.7" width="7.3" height="7.3"/><rect x="64.4" y="54.6" width="7.3" height="7.3"/><rect x="74.3" y="54.6" width="7.3" height="7.3"/></g>
-</svg></div>
-  <h1 class="display" id="nf-title">Ce coin est vide.</h1>
-  <p class="lead">La page demandée n’existe pas, ou le bien a été vendu.</p>
-  <a class="btn btn--gold" href="/biens/"><span>Voir les biens</span></a>
+<section class="sec listing" aria-labelledby="listing-title" data-explorer>
+  <header class="listing__head">
+    <nav class="crumbs" aria-label="Fil d’Ariane"><a href="/">Accueil</a><span>/</span><span aria-current="page">Nos biens</span></nav>
+    <h1 class="display" id="listing-title" data-split>Nos biens</h1>
+    <p class="lead" data-reveal>Chaque bien ci-dessous a été publié par l’agence. Les filtres restent dans l’adresse de la page : partagez-la telle quelle.</p>
+  </header>
+
+  <form class="filters" data-filters aria-label="Filtrer les biens" onsubmit="return false">
+    <div class="filters__group">
+      <span class="filters__label" id="f-type">Type</span>
+      <div class="seg seg--light" role="radiogroup" aria-labelledby="f-type" data-filter="type"></div>
+    </div>
+    <div class="filters__group">
+      <span class="filters__label" id="f-area-l">Secteur</span>
+      <div class="select" data-select="quartier" data-labelledby="f-area-l"></div>
+    </div>
+    <div class="filters__group">
+      <span class="filters__label" id="f-surf-l">Surface</span>
+      <div class="select" data-select="surface_min" data-labelledby="f-surf-l"></div>
+    </div>
+    <div class="filters__group">
+      <span class="filters__label" id="f-sort-l">Trier</span>
+      <div class="select" data-select="tri" data-labelledby="f-sort-l"></div>
+    </div>
+    <button class="btn btn--ghost" type="button" data-reset hidden><span>Effacer les filtres</span></button>
+  </form>
+
+  <p class="listing__count" aria-live="polite" data-count data-total="2">2 biens à vendre</p>
+  <div class="folio-grid" data-results>
+    
+<article class="card" data-card>
+  <a class="card__media bracketed" href="/biens/appartement-kerkouane-106-m2/" data-cursor="Voir"><img src="/assets/img/kerkouane-appartement-1.webp" alt="Séjour lumineux avec porte-fenêtre sur la terrasse" width="590" height="332" loading="lazy" decoding="async"><img class="alt" src="/assets/img/kerkouane-appartement-2.webp" alt="" width="590" height="332" loading="lazy" decoding="async">
+    <span class="card__tag">À vendre</span>
+  </a>
+  <div class="card__body">
+    <p class="card__meta">Appartement · Kerkouane <span class="ref">DEMO-001</span></p>
+    <h3 class="card__title"><a href="/biens/appartement-kerkouane-106-m2/">Appartement à 100 m de la plage</a></h3>
+    <p class="card__facts">106 m²<span aria-hidden="true"> · </span>100 m de la plage<span aria-hidden="true"> · </span>Habitation, vacances ou investissement</p>
+    <p class="card__price">Prix sur demande</p>
+  </div>
+</article>
+<article class="card" data-card>
+  <a class="card__media bracketed" href="/biens/villa-piscine-kelibia-226-m2/" data-cursor="Voir"><div class="plate"><svg class="mark plate__mark" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path class="mark__gold" d="M0 0H100V21H91V8.6H9V91.4H21.6V100H0Z"/><path class="mark__frame" fill-rule="evenodd" d="M24.8 25.3H100V100H24.8ZM31.7 32.2V93.1H93.1V32.2Z"/><g class="mark__win"><rect x="64.4" y="44.7" width="7.3" height="7.3"/><rect x="74.3" y="44.7" width="7.3" height="7.3"/><rect x="64.4" y="54.6" width="7.3" height="7.3"/><rect x="74.3" y="54.6" width="7.3" height="7.3"/></g></svg><p>Photos sur demande</p></div>
+    <span class="card__tag">À vendre</span>
+  </a>
+  <div class="card__body">
+    <p class="card__meta">Villa · Kélibia centre <span class="ref">DEMO-002</span></p>
+    <h3 class="card__title"><a href="/biens/villa-piscine-kelibia-226-m2/">Villa avec piscine au cœur de Kélibia</a></h3>
+    <p class="card__facts">226 m²<span aria-hidden="true"> · </span>3 chambres + suite parentale<span aria-hidden="true"> · </span>Piscine privée</p>
+    <p class="card__price">Prix sur demande</p>
+  </div>
+</article>
+  </div>
+  <div class="empty" data-empty hidden>
+    <p class="display-s">Aucun bien ne correspond, pour l’instant.</p>
+    <p>L’agence publie régulièrement de nouvelles adresses. Dites-lui ce que vous cherchez :</p>
+    <a class="btn btn--gold" href="tel:+21627758357"><span>Appeler le 27 758 357</span></a>
+  </div>
+  <nav class="pager" aria-label="Pagination" data-pager></nav>
 </section>
 
 </main>
@@ -114,6 +164,6 @@ setTimeout(function(){d.setAttribute('data-failsafe','')},6000);})();
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/lenis.min.js" defer></script>
-<script type="module" src="/assets/js/main.js?v=my076lrd"></script>
+<script type="module" src="/assets/js/main.js?v=my07e6pd"></script>
 </body>
 </html>
