@@ -1,0 +1,9 @@
+# Internal working files (not part of the site)
+CLAUDE.md
+qa/
+source-assets/
+scripts/shots.mjs
+scripts/qa-func.mjs
+node_modules/
+.DS_Store
+Thumbs.db

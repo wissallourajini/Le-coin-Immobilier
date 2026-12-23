@@ -1,0 +1,28 @@
+<!--meta {"out":"contact/index.html","page":"contact","canonical":"/contact/","title":"Contact — Le Coin Immobilier Kélibia","description":"Appelez Le Coin Immobilier au 27 758 357 ou 27 758 358, écrivez à contact@lecoinimmobilier.com, ou passez rue de l’Environnement à Kélibia."}-->
+<section class="sec contact" aria-labelledby="contact-title">
+  <nav class="crumbs" aria-label="Fil d’Ariane"><a href="/">Accueil</a><span>/</span><span aria-current="page">Contact</span></nav>
+  <h1 class="display" id="contact-title" data-split>Parlons de votre coin.</h1>
+
+  <div class="contact__grid">
+    <a class="cline bracketed" href="{{PHONE1_HREF}}" data-reveal><span class="k">Appeler</span><span class="v">{{PHONE1}}</span></a>
+    <a class="cline bracketed" href="{{PHONE2_HREF}}" data-reveal><span class="k">Appeler</span><span class="v">{{PHONE2}}</span></a>
+    <a class="cline bracketed" href="mailto:{{EMAIL}}" data-reveal><span class="k">Écrire</span><span class="v v--s">{{EMAIL}}</span></a>
+    <a class="cline bracketed" href="{{FACEBOOK}}" target="_blank" rel="noopener noreferrer" data-reveal><span class="k">Facebook</span><span class="v v--s">Le Coin Immobilier Kélibia</span></a>
+    <a class="cline bracketed" href="{{INSTAGRAM}}" target="_blank" rel="noopener noreferrer" data-reveal><span class="k">Instagram</span><span class="v v--s">@lecoin_immobilier_kelibia</span></a>
+    <div class="cline bracketed" data-reveal><span class="k">Passer</span><span class="v v--s">{{ADDRESS}}</span></div>
+  </div>
+
+  <form class="form bracketed" data-mailform data-subject="Demande d’information" aria-labelledby="form-title">
+    <h2 class="h3" id="form-title">Écrire à l’agence</h2>
+    <div class="field"><label for="c-name">Votre nom</label><input id="c-name" name="nom" autocomplete="name" required></div>
+    <div class="field"><label for="c-phone">Téléphone</label><input id="c-phone" name="telephone" type="tel" autocomplete="tel" inputmode="tel" required></div>
+    <div class="field field--full"><label for="c-msg">Message</label><textarea id="c-msg" name="message" rows="4" required placeholder="Je cherche un appartement près de la plage…"></textarea></div>
+    <button class="btn btn--gold" type="submit" data-magnetic><span>Préparer l’e-mail</span></button>
+    <p class="fine" data-form-status>Le bouton ouvre votre messagerie avec le message prêt : rien n’est envoyé sans vous.</p>
+  </form>
+
+  <div class="contact__map">
+    <div class="map bracketed" data-map="office" role="region" aria-label="Carte de Kélibia"><p class="map__fallback">Carte en chargement…</p></div>
+    <p class="fine">Position approximative : la rue exacte vous est indiquée par téléphone.</p>
+  </div>
+</section>

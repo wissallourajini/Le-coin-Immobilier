@@ -1,0 +1,39 @@
+<!--meta {"out":"biens/index.html","page":"biens","canonical":"/biens/","title":"Biens à vendre à Kélibia et Kerkouane — Le Coin Immobilier","description":"Tous les biens publiés par Le Coin Immobilier Kélibia : appartements et villas à vendre à Kerkouane et au centre de Kélibia, Cap Bon."}-->
+<section class="sec listing" aria-labelledby="listing-title" data-explorer>
+  <header class="listing__head">
+    <nav class="crumbs" aria-label="Fil d’Ariane"><a href="/">Accueil</a><span>/</span><span aria-current="page">Nos biens</span></nav>
+    <h1 class="display" id="listing-title" data-split>Nos biens</h1>
+    <p class="lead" data-reveal>Chaque bien ci-dessous a été publié par l’agence. Les filtres restent dans l’adresse de la page : partagez-la telle quelle.</p>
+  </header>
+
+  <form class="filters" data-filters aria-label="Filtrer les biens" onsubmit="return false">
+    <div class="filters__group">
+      <span class="filters__label" id="f-type">Type</span>
+      <div class="seg seg--light" role="radiogroup" aria-labelledby="f-type" data-filter="type"></div>
+    </div>
+    <div class="filters__group">
+      <span class="filters__label" id="f-area-l">Secteur</span>
+      <div class="select" data-select="quartier" data-labelledby="f-area-l"></div>
+    </div>
+    <div class="filters__group">
+      <span class="filters__label" id="f-surf-l">Surface</span>
+      <div class="select" data-select="surface_min" data-labelledby="f-surf-l"></div>
+    </div>
+    <div class="filters__group">
+      <span class="filters__label" id="f-sort-l">Trier</span>
+      <div class="select" data-select="tri" data-labelledby="f-sort-l"></div>
+    </div>
+    <button class="btn btn--ghost" type="button" data-reset hidden><span>Effacer les filtres</span></button>
+  </form>
+
+  <p class="listing__count" aria-live="polite" data-count data-total="{{COUNT}}">{{COUNT}} biens à vendre</p>
+  <div class="folio-grid" data-results>
+    {{CARDS}}
+  </div>
+  <div class="empty" data-empty hidden>
+    <p class="display-s">Aucun bien ne correspond, pour l’instant.</p>
+    <p>L’agence publie régulièrement de nouvelles adresses. Dites-lui ce que vous cherchez :</p>
+    <a class="btn btn--gold" href="{{PHONE1_HREF}}"><span>Appeler le {{PHONE1}}</span></a>
+  </div>
+  <nav class="pager" aria-label="Pagination" data-pager></nav>
+</section>

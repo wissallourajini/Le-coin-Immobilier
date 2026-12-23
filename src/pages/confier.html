@@ -1,0 +1,34 @@
+<!--meta {"out":"confier/index.html","page":"confier","canonical":"/confier/","title":"Confier un bien à Kélibia — Le Coin Immobilier","description":"Vous vendez un appartement, une villa ou un terrain à Kélibia ou Kerkouane ? Confiez-le au Coin Immobilier : 27 758 357."}-->
+<section class="sec confierpage" aria-labelledby="confier-page-title">
+  <nav class="crumbs" aria-label="Fil d’Ariane"><a href="/">Accueil</a><span>/</span><span aria-current="page">Confier un bien</span></nav>
+  <div class="confierpage__layout">
+    <div>
+      <h1 class="display" id="confier-page-title" data-split>Confiez-nous votre coin.</h1>
+      <p class="lead" data-reveal>Appartement, villa, maison ou terrain à Kélibia et alentour : décrivez votre bien en quelques mots, l’agence vous rappelle.</p>
+      <ol class="steps" data-reveal>
+        <li><span>I</span>Vous décrivez le bien ici, ou par téléphone au {{PHONE1}}.</li>
+        <li><span>II</span>L’agence vous rappelle pour en parler et le visiter.</li>
+        <li><span>III</span>Le bien est présenté à ses 84 000 abonnés.</li>
+      </ol>
+    </div>
+    <form class="form bracketed" data-mailform data-subject="Confier un bien" aria-labelledby="confier-form-title">
+      <h2 class="h3" id="confier-form-title">Votre bien</h2>
+      <div class="field field--full">
+        <span class="field__label" id="cf-type-l">Type de bien</span>
+        <div class="seg seg--light" role="radiogroup" aria-labelledby="cf-type-l">
+          <label><input type="radio" name="type" value="Appartement" checked><span>Appartement</span></label>
+          <label><input type="radio" name="type" value="Villa"><span>Villa</span></label>
+          <label><input type="radio" name="type" value="Maison"><span>Maison</span></label>
+          <label><input type="radio" name="type" value="Terrain"><span>Terrain</span></label>
+        </div>
+      </div>
+      <div class="field"><label for="cf-area">Secteur</label><input id="cf-area" name="secteur" placeholder="Kélibia, Kerkouane, Hammam Ghezèze…"></div>
+      <div class="field"><label for="cf-surf">Surface (m²)</label><input id="cf-surf" name="surface" inputmode="numeric" pattern="[0-9 ]*"></div>
+      <div class="field"><label for="cf-name">Votre nom</label><input id="cf-name" name="nom" autocomplete="name" required></div>
+      <div class="field"><label for="cf-phone">Téléphone</label><input id="cf-phone" name="telephone" type="tel" autocomplete="tel" inputmode="tel" required></div>
+      <div class="field field--full"><label for="cf-msg">Quelques mots</label><textarea id="cf-msg" name="message" rows="3" placeholder="Vue mer, étage, travaux, prix souhaité…"></textarea></div>
+      <button class="btn btn--gold" type="submit" data-magnetic><span>Préparer l’e-mail</span></button>
+      <p class="fine" data-form-status>Le bouton ouvre votre messagerie avec le message prêt : rien n’est envoyé sans vous.</p>
+    </form>
+  </div>
+</section>

@@ -1,0 +1,155 @@
+<!--meta {"out":"index.html","page":"home","canonical":"/","title":"Le Coin Immobilier Kélibia — appartements, villas et terrains au Cap Bon","description":"Agence immobilière à Kélibia (Nabeul) : appartements, villas et terrains à vendre, de Kerkouane au centre-ville. Facilité de paiement sur 5 ans. 27 758 357."}-->
+<div class="stage" data-stage>
+  <section class="hero" aria-labelledby="hero-title" data-hero>
+    <div class="hero__poster" aria-hidden="true">{{MARK_XL}}</div>
+    <div class="hero__canvas" data-hero3d aria-hidden="true"></div>
+    <div class="hero__veil" aria-hidden="true"></div>
+
+    <div class="hero__copy" data-hero-copy>
+    <p class="hero__rail" aria-hidden="true"><span>Kélibia</span><span>Cap Bon</span><span>36°50′ N · 11°05′ E</span></p>
+
+    <div class="hero__corner hero__corner--tr" data-hero-in>
+      <p class="ar" lang="ar" dir="rtl">{{MOTTO}}</p>
+      <p class="hero__motto-fr">{{MOTTO_FR}}</p>
+    </div>
+
+    <div class="hero__corner hero__corner--br" data-hero-in>
+      <h1 class="hero__title" id="hero-title">
+        <span class="line"><span>Une grande maison</span></span>
+        <span class="line"><span>au coin de la mer.</span></span>
+      </h1>
+      <p class="hero__sub">Le Coin Immobilier, agence à Kélibia : appartements, villas et terrains du Cap Bon, de Kerkouane au cœur de la ville.</p>
+    </div>
+
+    <form class="hero__search" action="/biens/" method="get" data-hero-in data-hero-search aria-label="Rechercher un bien">
+      <fieldset>
+        <legend>Je cherche</legend>
+        <div class="seg" role="radiogroup" aria-label="Type de bien" data-seg>
+          <label><input type="radio" name="type" value="" checked><span>Tout</span></label>
+          <label><input type="radio" name="type" value="appartement"><span>Appartement</span></label>
+          <label><input type="radio" name="type" value="villa"><span>Villa</span></label>
+        </div>
+      </fieldset>
+      <button class="btn btn--gold" type="submit" data-magnetic><span>Voir <b data-hero-count>{{COUNT}}</b>&nbsp;biens</span></button>
+    </form>
+
+    <p class="hero__hint" aria-hidden="true"><span class="hint-touch">Touchez la fenêtre</span><span class="hint-scroll">Entrez par la fenêtre</span><i></i></p>
+    </div>
+  </section>
+
+  <section class="fenetre" id="fenetre" aria-labelledby="fenetre-title" data-fenetre>
+    <h2 class="sr-only" id="fenetre-title">Entrer chez Le Coin Immobilier</h2>
+    <div class="fenetre__grid">
+      <a class="pane" href="/biens/" data-pane>
+        <span class="pane__n">I</span>
+        <span class="pane__t">Acheter</span>
+        <span class="pane__d">Appartements et villas publiés par l’agence, à Kerkouane et à Kélibia.</span>
+      </a>
+      <a class="pane" href="/confier/" data-pane>
+        <span class="pane__n">II</span>
+        <span class="pane__t">Vendre</span>
+        <span class="pane__d">Confiez votre bien à une agence suivie par 84 000 personnes sur Facebook.</span>
+      </a>
+      <a class="pane" href="#marches" data-pane>
+        <span class="pane__n">III</span>
+        <span class="pane__t">Payer en 5 ans</span>
+        <span class="pane__d">L’offre de fin d’année : une facilité de paiement sur 5 ans.</span>
+      </a>
+      <a class="pane" href="#cap" data-pane>
+        <span class="pane__n">IV</span>
+        <span class="pane__t">Kélibia</span>
+        <span class="pane__d">Le fort, le port, les plages et Kerkouane, en relief.</span>
+      </a>
+    </div>
+  </section>
+</div>
+
+<section class="sec biens" id="biens" aria-labelledby="biens-title">
+  <header class="sec__head">
+    <h2 class="display" id="biens-title" data-split>Les biens du moment</h2>
+    <p class="lead" data-reveal>Deux adresses publiées par l’agence en décembre : un appartement à cent mètres de la plage de Kerkouane, et une villa avec piscine au cœur de Kélibia.</p>
+  </header>
+  <div class="folios" data-folio-stack>
+    {{FOLIOS}}
+  </div>
+  <p class="biens__all" data-reveal><a class="btn btn--line" href="/biens/"><span>Tous les biens</span></a></p>
+</section>
+
+<section class="sec cap" id="cap" aria-labelledby="cap-title">
+  <div class="cap__layout">
+    <header class="cap__text">
+      <h2 class="display" id="cap-title" data-split>Le Cap en relief</h2>
+      <p class="lead" data-reveal>Kélibia tient le coin du Cap Bon, face à la mer. Faites tourner la maquette, puis choisissez un repère.</p>
+      <ul class="cap__list" role="list" data-cap-list>
+        <li><button type="button" data-place="fort"><span class="k">Le fort</span><span class="v">sur son promontoire, au-dessus du port</span></button></li>
+        <li><button type="button" data-place="port"><span class="k">Le port</span><span class="v">le port de pêche, au pied du fort</span></button></li>
+        <li><button type="button" data-place="mansoura"><span class="k">Les plages</span><span class="v">le sable clair qui file vers le nord</span></button></li>
+        <li><button type="button" data-place="kerkouane"><span class="k">Kerkouane</span><span class="v">l’appartement à 100 m de la plage</span></button></li>
+        <li><button type="button" data-place="centre"><span class="k">Kélibia centre</span><span class="v">la villa avec piscine, et l’agence</span></button></li>
+      </ul>
+      <p class="fine">Maquette stylisée, sans échelle : les repères indiquent des secteurs, pas des adresses.</p>
+    </header>
+    <div class="cap__scene bracketed" data-cap3d data-cursor="Tourner">
+      <div class="cap__fallback" aria-hidden="true">{{MARK_XL}}</div>
+      <p class="cap__label" data-cap-label aria-live="polite"></p>
+    </div>
+  </div>
+</section>
+
+<section class="sec marches" id="marches" aria-labelledby="marches-title">
+  <div class="marches__layout">
+    <header class="marches__text">
+      <h2 class="display" id="marches-title" data-split>Les 60 marches</h2>
+      <p class="lead" data-reveal>L’offre de fin d’année de l’agence : une <strong>facilité de paiement sur 5 ans</strong>. Chaque mois est une marche ; la maison vous attend en haut.</p>
+      <form class="sim" data-sim aria-label="Simulation de la facilité de paiement" onsubmit="return false">
+        <div class="range" data-range>
+          <label for="sim-price">Prix du bien</label>
+          <output for="sim-price" data-out="price">300 000 DT</output>
+          <input id="sim-price" type="range" min="50000" max="1500000" step="10000" value="300000" data-sim-price>
+        </div>
+        <div class="range" data-range>
+          <label for="sim-down">Apport</label>
+          <output for="sim-down" data-out="down">30 %</output>
+          <input id="sim-down" type="range" min="0" max="80" step="5" value="30" data-sim-down>
+        </div>
+        <div class="range" data-range>
+          <label for="sim-months">Durée</label>
+          <output for="sim-months" data-out="months">60 mois</output>
+          <input id="sim-months" type="range" min="6" max="60" step="6" value="60" data-sim-months>
+        </div>
+        <p class="sim__result" aria-live="polite">
+          <span class="sim__big" data-out="monthly">3 500 DT</span>
+          <span class="sim__small">par mois, après un apport de <b data-out="downAmount">90 000 DT</b></span>
+        </p>
+        <p class="fine">Simulation indicative, sans intérêts ni frais. Les conditions réelles de la facilité sont fixées par l’agence : appelez le {{PHONE1}}.</p>
+      </form>
+    </header>
+    <div class="marches__scene" data-marches3d aria-hidden="true"></div>
+  </div>
+</section>
+
+<section class="sec confier" aria-labelledby="confier-title">
+  <div class="confier__box bracketed" data-reveal>
+    <h2 class="display" id="confier-title">Vous vendez à Kélibia ?</h2>
+    <p class="lead">Appartement, villa ou terrain : l’agence présente votre bien à sa communauté de 84 000 abonnés.</p>
+    <div class="confier__actions">
+      <a class="btn btn--gold" href="/confier/" data-magnetic><span>Confier mon bien</span></a>
+      <a class="btn btn--line" href="{{PHONE1_HREF}}"><span>Appeler le {{PHONE1}}</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="sec trouver" id="trouver" aria-labelledby="trouver-title">
+  <div class="trouver__layout">
+    <div class="trouver__text">
+      <h2 class="display" id="trouver-title" data-split>Nous trouver</h2>
+      <address>
+        <p class="big">Rue de l’Environnement<br>Kélibia, Nabeul</p>
+        <p><a class="lnk" href="{{PHONE1_HREF}}">{{PHONE1}}</a> · <a class="lnk" href="{{PHONE2_HREF}}">{{PHONE2}}</a></p>
+        <p><a class="lnk" href="mailto:{{EMAIL}}">{{EMAIL}}</a></p>
+      </address>
+      <p class="fine">Position approximative : la rue exacte vous est indiquée par téléphone.</p>
+    </div>
+    <div class="map bracketed" data-map="office" role="region" aria-label="Carte de Kélibia"><p class="map__fallback">Carte en chargement…</p></div>
+  </div>
+</section>

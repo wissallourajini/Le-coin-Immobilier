@@ -1,0 +1,5 @@
+<svg style="background:#040227" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" aria-hidden="true" focusable="false">
+  <path fill="#EBAD0E" d="M0 0H100V21H91V8.6H9V91.4H21.6V100H0Z"/>
+  <path fill="#fff" fill-rule="evenodd" d="M24.8 25.3H100V100H24.8ZM31.7 32.2V93.1H93.1V32.2Z"/>
+  <g fill="#EBAD0E"><rect x="64.4" y="44.7" width="7.3" height="7.3"/><rect x="74.3" y="44.7" width="7.3" height="7.3"/><rect x="64.4" y="54.6" width="7.3" height="7.3"/><rect x="74.3" y="54.6" width="7.3" height="7.3"/></g>
+</svg>
